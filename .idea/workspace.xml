@@ -5,12 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9b580136-cb84-4a20-8f90-472bc942b255" name="Changes" comment="dasd">
-      <change afterPath="$PROJECT_DIR$/../MainPageKDoma/Photo/KDomaLogo.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../MainPageKDoma/Photo/MebelGradPhoto.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../MainPageKDoma/Photo/SofiDeMarkoPhoto.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../MainPageKDoma/Photo/WipartPhoto.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MainPageKDoma/Photo/Document.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MainPageKDoma/Photo/SecondPointer.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MainPageKDoma/Photo/WhitePointer.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../MainPageKDoma/Home/Home.css" beforeDir="false" afterPath="$PROJECT_DIR$/../MainPageKDoma/Home/Home.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../MainPageKDoma/Home/Home.html" beforeDir="false" afterPath="$PROJECT_DIR$/../MainPageKDoma/Home/Home.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../MainPageKDoma/Photo/36c882cdc2947e1705e09dd47454620d8595e62c.png" beforeDir="false" afterPath="$PROJECT_DIR$/../MainPageKDoma/Photo/mainlogo.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -108,7 +108,12 @@
       <workItem from="1758181149833" duration="13916000" />
       <workItem from="1758220679740" duration="28000" />
       <workItem from="1758220728397" duration="192000" />
-      <workItem from="1758274691830" duration="23594000" />
+      <workItem from="1758274691830" duration="24290000" />
+      <workItem from="1758304620993" duration="116000" />
+      <workItem from="1758304899356" duration="120000" />
+      <workItem from="1758305130194" duration="79000" />
+      <workItem from="1758305306000" duration="109000" />
+      <workItem from="1758706369245" duration="14007000" />
     </task>
     <task id="LOCAL-00001" summary="sdsa">
       <option name="closed" value="true" />
@@ -134,7 +139,15 @@
       <option name="project" value="LOCAL" />
       <updated>1758195924209</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="dasd">
+      <option name="closed" value="true" />
+      <created>1758299034747</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1758299034747</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
