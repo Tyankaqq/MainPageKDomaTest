@@ -109,7 +109,8 @@
       <workItem from="1758304899356" duration="120000" />
       <workItem from="1758305130194" duration="79000" />
       <workItem from="1758305306000" duration="109000" />
-      <workItem from="1758706369245" duration="17690000" />
+      <workItem from="1758706369245" duration="18810000" />
+      <workItem from="1758730785240" duration="4479000" />
     </task>
     <task id="LOCAL-00001" summary="sdsa">
       <option name="closed" value="true" />
@@ -151,7 +152,15 @@
       <option name="project" value="LOCAL" />
       <updated>1758720916417</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="dasd">
+      <option name="closed" value="true" />
+      <created>1758724467338</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1758724467338</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
